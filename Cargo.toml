@@ -1,0 +1,3 @@
+[workspace]
+members = ["envy-core", "envy-cli"]
+resolver = "2"

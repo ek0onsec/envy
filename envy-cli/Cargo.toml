@@ -1,0 +1,15 @@
+[package]
+name = "envy"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "envy"
+path = "src/main.rs"
+
+[dependencies]
+envy-core = { path = "../envy-core" }
+clap = { version = "4", features = ["derive"] }
+rpassword = "7"
+colored = "2"
+dirs = "5"
