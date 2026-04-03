@@ -1,0 +1,15 @@
+# Rust
+target/
+Cargo.lock
+
+# Secrets (never commit)
+.envy
+*.rdb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
